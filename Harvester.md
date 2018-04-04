@@ -1,6 +1,6 @@
-The Harvester is a chest, which harvests **beetroot**, **wheat**, **carrots**, **potatoes**, **netherwarts** and **cocoa** in the defined radius of it. The crop is replanted and the items land in the Harvesters inventory. At the moment the harvester can`t use the Minecraft loottables and has therefore his own (configurable) loottables.
+The Harvester is a chest, which harvests **beetroot**, **wheat**, **carrots**, **potatoes**, **netherwarts** and **cocoa** in the defined radius of it. The crop is replanted and the items land in the Harvesters inventory. At the moment the harvester can`t use the Minecraft loottables and has therefore it`s own (configurable) loottables. It was first implemented in version 1.4. 
 
-* The Harvester will continue his work even if the inventory is full! The harvested items are lost!
+* The Harvester will continue it`s work even if the inventory is full! The harvested items are lost!
 * The Harvester will only work if the crops are on the same (y-) level!
 
 ***
