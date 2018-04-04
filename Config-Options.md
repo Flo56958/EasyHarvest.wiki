@@ -1,0 +1,7 @@
+* _Damage_: [_integer_] what Damage should the tool get when harvesting (will be cast to short) [default: 1]
+* _includeEnchantments_: [_boolean_] should the enchantment of the tool be recognized by the plugin [default: true]
+* _playSound_: [_boolean_] should there be a harvesting sound or not [default: true]
+* _replant_: [_boolean_] Should there be replanting after harvest [default: true]
+* _AllowAnyTool_: [_boolean_] If true: you can harvest with anything (even bare hand) [default: false]
+* _acceptedTools_: [list of _string_ / _material_]: change the item/tool that can harvest (must be written like WOOD_HOE)
+a list of every Material (version-dependent!) can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). (Is irrelevant if AllowAnyTool is true)
