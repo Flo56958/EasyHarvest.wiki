@@ -8,6 +8,7 @@ The Harvester is a chest, which harvests **beetroot**, **wheat**, **carrots**, *
 
 **TIPPS:**
 * you can connect a hopper to the Harvester to automatically empty the items into a bigger chest system
+* due to programming, the Harvester prefers crop in the south-east of it (to clear more lag: place the harvester north-west from crops) 
 
 
 ***
