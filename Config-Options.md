@@ -15,7 +15,7 @@ a list of every Material (version-dependent!) can be found [here](https://hub.sp
 * _replant_: [_boolean_] Should there be replanting after harvest [default: true]
 * _AmountPerHarvest_: [_integer_] sets the amount per crop loot per harvest
 
-### GrowthStopper:
+### GrowthStopper
 * enable: false
 * BlockType: sets the block type for the GrowthStopper (must be written like DIAMOND_BLOCK)
 a list of every Material (version-dependent!) can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) [default: SOUL_SAND]
